@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw_roadwork.json
+data/geocode_cache.json
+data/roadwork_*.csv
